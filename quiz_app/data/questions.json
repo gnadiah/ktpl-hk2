@@ -1,0 +1,2054 @@
+{
+  "questions": [
+    {
+      "qid": "short-1",
+      "kind": "short_answer",
+      "section_id": "short-i-quy-n-v-ngh-a-v-trong-h-n-nh-n-v-gia-nh",
+      "section_title": "I. QUYỀN VÀ NGHĨA VỤ TRONG HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 1,
+      "prompt": "Công dân nam và nữ được phép kết hôn khi đạt độ tuổi nào?",
+      "answer_text": "Nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-2",
+      "kind": "short_answer",
+      "section_id": "short-i-quy-n-v-ngh-a-v-trong-h-n-nh-n-v-gia-nh",
+      "section_title": "I. QUYỀN VÀ NGHĨA VỤ TRONG HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 2,
+      "prompt": "Hôn nhân tại Việt Nam được thực hiện theo những nguyên tắc cơ bản nào?",
+      "answer_text": "Tự nguyện, tiến bộ, một vợ một chồng, vợ chồng bình đẳng, tôn trọng lẫn nhau.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-3",
+      "kind": "short_answer",
+      "section_id": "short-i-quy-n-v-ngh-a-v-trong-h-n-nh-n-v-gia-nh",
+      "section_title": "I. QUYỀN VÀ NGHĨA VỤ TRONG HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 3,
+      "prompt": "Những hành vi nào bị pháp luật nghiêm cấm để bảo vệ chế độ hôn nhân?",
+      "answer_text": "Kết hôn giả tạo, tảo hôn, cưỡng ép kết hôn, lừa dối kết hôn, cản trở kết hôn.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-4",
+      "kind": "short_answer",
+      "section_id": "short-i-quy-n-v-ngh-a-v-trong-h-n-nh-n-v-gia-nh",
+      "section_title": "I. QUYỀN VÀ NGHĨA VỤ TRONG HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 4,
+      "prompt": "Việc kết hôn chỉ có giá trị pháp lý khi nào?",
+      "answer_text": "Khi được đăng ký tại cơ quan nhà nước có thẩm quyền theo quy định của pháp luật.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-5",
+      "kind": "short_answer",
+      "section_id": "short-i-quy-n-v-ngh-a-v-trong-h-n-nh-n-v-gia-nh",
+      "section_title": "I. QUYỀN VÀ NGHĨA VỤ TRONG HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 5,
+      "prompt": "Trong quan hệ nhân thân, vợ chồng có quyền và nghĩa vụ ngang nhau trong việc gì?",
+      "answer_text": "Lựa chọn nơi cư trú; tôn trọng danh dự, nhân phẩm, uy tín và quyền tự do tín ngưỡng, tôn giáo của nhau.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-6",
+      "kind": "short_answer",
+      "section_id": "short-i-quy-n-v-ngh-a-v-trong-h-n-nh-n-v-gia-nh",
+      "section_title": "I. QUYỀN VÀ NGHĨA VỤ TRONG HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 6,
+      "prompt": "Đối với tài sản chung của vợ chồng, việc dùng tài sản đó để đầu tư kinh doanh phải thực hiện như thế nào?",
+      "answer_text": "Phải được bàn bạc, thỏa thuận giữa vợ và chồng.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-7",
+      "kind": "short_answer",
+      "section_id": "short-i-quy-n-v-ngh-a-v-trong-h-n-nh-n-v-gia-nh",
+      "section_title": "I. QUYỀN VÀ NGHĨA VỤ TRONG HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 7,
+      "prompt": "Nghĩa vụ của con cái đối với cha mẹ là gì?",
+      "answer_text": "Yêu quý, kính trọng, biết ơn, hiếu thảo và phụng dưỡng cha mẹ.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-8",
+      "kind": "short_answer",
+      "section_id": "short-ii-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "II. QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 8,
+      "prompt": "Quyền bình đẳng về cơ hội học tập của công dân được thể hiện như thế nào?",
+      "answer_text": "Không phân biệt dân tộc, tôn giáo, tín ngưỡng, giới tính, nguồn gốc gia đình, địa vị xã hội hay hoàn cảnh kinh tế.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-9",
+      "kind": "short_answer",
+      "section_id": "short-ii-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "II. QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 9,
+      "prompt": "Thế nào là quyền được học không hạn chế của công dân?",
+      "answer_text": "Công dân có thể học từ bậc thấp đến bậc cao (Tiểu học, Trung học, Đại học, Sau đại học).",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-10",
+      "kind": "short_answer",
+      "section_id": "short-ii-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "II. QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 10,
+      "prompt": "\"Học suốt đời\" được hiểu như thế nào qua ví dụ trong nguồn?",
+      "answer_text": "Là việc duy trì tinh thần học tập không giới hạn tuổi tác, như trường hợp ông Đ 70 tuổi vẫn theo học đại học.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-11",
+      "kind": "short_answer",
+      "section_id": "short-ii-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "II. QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 11,
+      "prompt": "Mọi công dân trong độ tuổi quy định có nghĩa vụ gì đối với giáo dục?",
+      "answer_text": "Nghĩa vụ học tập để thực hiện phổ cập giáo dục và hoàn thành giáo dục bắt buộc.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-12",
+      "kind": "short_answer",
+      "section_id": "short-ii-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "II. QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 12,
+      "prompt": "Nhà nước có chính sách gì để hỗ trợ học sinh có hoàn cảnh đặc biệt hoặc ở vùng khó khăn?",
+      "answer_text": "Thực hiện trợ cấp và miễn, giảm học phí cho người khuyết tật, hộ nghèo, người dân tộc thiểu số vùng đặc biệt khó khăn.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-13",
+      "kind": "short_answer",
+      "section_id": "short-ii-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "II. QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 13,
+      "prompt": "Một trong những nhiệm vụ của người học theo Luật Giáo dục là gì?",
+      "answer_text": "Tôn trọng nhà giáo, cán bộ và người lao động của cơ sở giáo dục.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-14",
+      "kind": "short_answer",
+      "section_id": "short-iii-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "III. BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 14,
+      "prompt": "Hiến pháp 2013 quy định quyền của mọi người đối với y tế như thế nào?",
+      "answer_text": "Mọi người có quyền được bảo vệ, chăm sóc sức khỏe và bình đẳng trong việc sử dụng các dịch vụ y tế.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-15",
+      "kind": "short_answer",
+      "section_id": "short-iii-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "III. BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 15,
+      "prompt": "Nghĩa vụ của người bệnh khi điều trị tại cơ sở y tế là gì?",
+      "answer_text": "Tôn trọng người hành nghề; cung cấp thông tin trung thực về nhân thân và tình trạng sức khỏe; chi trả chi phí theo quy định.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-16",
+      "kind": "short_answer",
+      "section_id": "short-iii-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "III. BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 16,
+      "prompt": "Quyền bí mật riêng tư của người bệnh được quy định như thế nào?",
+      "answer_text": "Được giữ bí mật thông tin trong hồ sơ bệnh án và thông tin đời tư, trừ trường hợp luật có quy định khác.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-17",
+      "kind": "short_answer",
+      "section_id": "short-iii-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "III. BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 17,
+      "prompt": "Hệ thống an sinh xã hội của Nhà nước bao gồm những chính sách lớn nào?",
+      "answer_text": "Hỗ trợ việc làm/thu nhập; Bảo hiểm; Trợ giúp xã hội; Bảo đảm các dịch vụ xã hội cơ bản.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-18",
+      "kind": "short_answer",
+      "section_id": "short-iii-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "III. BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 18,
+      "prompt": "Nhà nước hỗ trợ đột xuất cho công dân trong những tình huống nào?",
+      "answer_text": "Khi gặp rủi ro không lường trước hoặc vượt quá khả năng kiểm soát như thiên tai, hỏa hoạn, dịch bệnh.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-19",
+      "kind": "short_answer",
+      "section_id": "short-iii-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "III. BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 19,
+      "prompt": "Người lao động có quyền gì đối với bảo hiểm xã hội?",
+      "answer_text": "Được tham gia và hưởng các chế độ bảo hiểm xã hội, nhận lương hưu và trợ cấp đầy đủ, kịp thời.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-20",
+      "kind": "short_answer",
+      "section_id": "short-iii-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "III. BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 20,
+      "prompt": "Hành vi nào bị nghiêm cấm đối với người tham gia bảo hiểm y tế?",
+      "answer_text": "Sử dụng thẻ bảo hiểm y tế không đúng mục đích hoặc cho người khác mượn thẻ.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-21",
+      "kind": "short_answer",
+      "section_id": "short-iv-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "IV. DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 21,
+      "prompt": "Công dân có quyền gì đối với di sản văn hóa?",
+      "answer_text": "Quyền hưởng thụ, tiếp cận các giá trị văn hóa; tham quan, nghiên cứu và truyền bá tư liệu về di sản.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-22",
+      "kind": "short_answer",
+      "section_id": "short-iv-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "IV. DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 22,
+      "prompt": "Nghĩa vụ của công dân khi phát hiện cổ vật hoặc bảo vật quốc gia là gì?",
+      "answer_text": "Thông báo kịp thời và giao nộp cho cơ quan nhà nước có thẩm quyền nơi gần nhất.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-23",
+      "kind": "short_answer",
+      "section_id": "short-iv-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "IV. DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 23,
+      "prompt": "Hiến pháp 2013 quy định quyền và nghĩa vụ về môi trường như thế nào?",
+      "answer_text": "Mọi người có quyền được sống trong môi trường trong lành và có nghĩa vụ bảo vệ môi trường.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-24",
+      "kind": "short_answer",
+      "section_id": "short-iv-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "IV. DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 24,
+      "prompt": "Trách nhiệm của hộ gia đình trong bảo vệ môi trường là gì?",
+      "answer_text": "Phân loại rác thải tại nguồn; xả nước thải đúng nơi quy định; không phát tán khí thải hay tiếng ồn gây ảnh hưởng cộng đồng.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-25",
+      "kind": "short_answer",
+      "section_id": "short-iv-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "IV. DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 25,
+      "prompt": "Khai thác tài nguyên thiên nhiên phải tuân thủ nguyên tắc gì?",
+      "answer_text": "Phải có giấy phép, khai thác đi đôi với giữ gìn, tái tạo và trong định mức cho phép.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-26",
+      "kind": "short_answer",
+      "section_id": "short-iv-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "IV. DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 26,
+      "prompt": "Công dân có quyền gì khi phát hiện hành vi vi phạm pháp luật về bảo vệ môi trường?",
+      "answer_text": "Có quyền khiếu nại, tố cáo hành vi vi phạm với cơ quan có thẩm quyền.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-27",
+      "kind": "short_answer",
+      "section_id": "short-iv-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "IV. DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 27,
+      "prompt": "Vai trò của môi trường đối với phát triển kinh tế - xã hội là gì?",
+      "answer_text": "Là điều kiện, nền tảng, yếu tố trung tâm và tiên quyết cho phát triển bền vững.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-28",
+      "kind": "short_answer",
+      "section_id": "short-v-ph-p-lu-t-qu-c-t-v-ch-quy-n-qu-c-gia",
+      "section_title": "V. PHÁP LUẬT QUỐC TẾ VÀ CHỦ QUYỀN QUỐC GIA",
+      "source_number": 28,
+      "prompt": "Chủ thể chính của pháp luật quốc tế bao gồm những ai?",
+      "answer_text": "Chủ yếu là các quốc gia, ngoài ra còn có các tổ chức quốc tế liên chính phủ và các dân tộc đang đấu tranh giành độc lập.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-29",
+      "kind": "short_answer",
+      "section_id": "short-v-ph-p-lu-t-qu-c-t-v-ch-quy-n-qu-c-gia",
+      "section_title": "V. PHÁP LUẬT QUỐC TẾ VÀ CHỦ QUYỀN QUỐC GIA",
+      "source_number": 29,
+      "prompt": "Vai trò quan trọng nhất của pháp luật quốc tế là gì?",
+      "answer_text": "Điều chỉnh quan hệ giữa các quốc gia nhằm duy trì hòa bình, an ninh và thúc đẩy hợp tác quốc tế.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-30",
+      "kind": "short_answer",
+      "section_id": "short-v-ph-p-lu-t-qu-c-t-v-ch-quy-n-qu-c-gia",
+      "section_title": "V. PHÁP LUẬT QUỐC TẾ VÀ CHỦ QUYỀN QUỐC GIA",
+      "source_number": 30,
+      "prompt": "Một trong những nguyên tắc cơ bản của pháp luật quốc tế hiện đại là gì?",
+      "answer_text": "Cấm dùng vũ lực hoặc đe dọa dùng vũ lực trong quan hệ quốc tế.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-31",
+      "kind": "short_answer",
+      "section_id": "short-v-ph-p-lu-t-qu-c-t-v-ch-quy-n-qu-c-gia",
+      "section_title": "V. PHÁP LUẬT QUỐC TẾ VÀ CHỦ QUYỀN QUỐC GIA",
+      "source_number": 31,
+      "prompt": "Nguyên tắc \"Không can thiệp vào công việc nội bộ\" yêu cầu điều gì?",
+      "answer_text": "Không quốc gia nào có quyền can thiệp trực tiếp hay gián tiếp vào các công việc đối nội hoặc đối ngoại của quốc gia khác.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-32",
+      "kind": "short_answer",
+      "section_id": "short-v-ph-p-lu-t-qu-c-t-v-ch-quy-n-qu-c-gia",
+      "section_title": "V. PHÁP LUẬT QUỐC TẾ VÀ CHỦ QUYỀN QUỐC GIA",
+      "source_number": 32,
+      "prompt": "Dân cư của một quốc gia bao gồm những bộ phận nào?",
+      "answer_text": "Công dân của quốc gia đó, công dân nước ngoài và người không quốc tịch.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-33",
+      "kind": "short_answer",
+      "section_id": "short-v-ph-p-lu-t-qu-c-t-v-ch-quy-n-qu-c-gia",
+      "section_title": "V. PHÁP LUẬT QUỐC TẾ VÀ CHỦ QUYỀN QUỐC GIA",
+      "source_number": 33,
+      "prompt": "Lãnh thổ quốc gia bao gồm những bộ phận cấu thành nào?",
+      "answer_text": "Vùng đất, vùng nước, vùng trời và vùng lòng đất.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-34",
+      "kind": "short_answer",
+      "section_id": "short-v-ph-p-lu-t-qu-c-t-v-ch-quy-n-qu-c-gia",
+      "section_title": "V. PHÁP LUẬT QUỐC TẾ VÀ CHỦ QUYỀN QUỐC GIA",
+      "source_number": 34,
+      "prompt": "Biên giới quốc gia trên biển được xác định theo văn kiện quốc tế nào?",
+      "answer_text": "Công ước của Liên hợp quốc về Luật Biển năm 1982 (UNCLOS).",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-35",
+      "kind": "short_answer",
+      "section_id": "short-v-ph-p-lu-t-qu-c-t-v-ch-quy-n-qu-c-gia",
+      "section_title": "V. PHÁP LUẬT QUỐC TẾ VÀ CHỦ QUYỀN QUỐC GIA",
+      "source_number": 35,
+      "prompt": "\"Bảo hộ công dân\" là hoạt động của ai?",
+      "answer_text": "Là hoạt động của các cơ quan nhà nước có thẩm quyền nhằm bảo vệ quyền lợi của công dân nước mình khi ở nước ngoài.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-36",
+      "kind": "short_answer",
+      "section_id": "short-vi-wto-v-h-p-ng-th-ng-m-i-qu-c-t",
+      "section_title": "VI. WTO VÀ HỢP ĐỒNG THƯƠNG MẠI QUỐC TẾ",
+      "source_number": 36,
+      "prompt": "Mục tiêu của Tổ chức Thương mại Thế giới (WTO) là gì?",
+      "answer_text": "Thiết lập và duy trì một nền thương mại toàn cầu tự do, thuận lợi và minh bạch.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-37",
+      "kind": "short_answer",
+      "section_id": "short-vi-wto-v-h-p-ng-th-ng-m-i-qu-c-t",
+      "section_title": "VI. WTO VÀ HỢP ĐỒNG THƯƠNG MẠI QUỐC TẾ",
+      "source_number": 37,
+      "prompt": "\"Đối xử tối huệ quốc\" (MFN) trong WTO được hiểu như thế nào?",
+      "answer_text": "Không phân biệt đối xử giữa các đối tác thương mại; ưu đãi dành cho một thành viên phải được áp dụng cho tất cả các thành viên khác.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-38",
+      "kind": "short_answer",
+      "section_id": "short-vi-wto-v-h-p-ng-th-ng-m-i-qu-c-t",
+      "section_title": "VI. WTO VÀ HỢP ĐỒNG THƯƠNG MẠI QUỐC TẾ",
+      "source_number": 38,
+      "prompt": "\"Đối xử quốc gia\" (NT) yêu cầu điều gì?",
+      "answer_text": "Dành cho sản phẩm/dịch vụ của nước thành viên khác những ưu đãi không kém hơn so với sản phẩm/dịch vụ trong nước.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-39",
+      "kind": "short_answer",
+      "section_id": "short-vi-wto-v-h-p-ng-th-ng-m-i-qu-c-t",
+      "section_title": "VI. WTO VÀ HỢP ĐỒNG THƯƠNG MẠI QUỐC TẾ",
+      "source_number": 39,
+      "prompt": "Nguyên tắc minh bạch của WTO đòi hỏi các nước thành viên phải làm gì?",
+      "answer_text": "Phải thông báo và công bố các biện pháp có liên quan hoặc tác động đến việc thi hành các hiệp định thương mại quốc tế.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-40",
+      "kind": "short_answer",
+      "section_id": "short-vi-wto-v-h-p-ng-th-ng-m-i-qu-c-t",
+      "section_title": "VI. WTO VÀ HỢP ĐỒNG THƯƠNG MẠI QUỐC TẾ",
+      "source_number": 40,
+      "prompt": "Hợp đồng thương mại quốc tế có đặc điểm gì về chủ thể?",
+      "answer_text": "Phải có ít nhất một bên là thương nhân, quốc gia hoặc các tổ chức kinh tế.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-41",
+      "kind": "short_answer",
+      "section_id": "short-vi-wto-v-h-p-ng-th-ng-m-i-qu-c-t",
+      "section_title": "VI. WTO VÀ HỢP ĐỒNG THƯƠNG MẠI QUỐC TẾ",
+      "source_number": 41,
+      "prompt": "Đối tượng của hợp đồng thương mại quốc tế thường là gì?",
+      "answer_text": "Là động sản (có thể di chuyển qua biên giới các nước).",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-42",
+      "kind": "short_answer",
+      "section_id": "short-vi-wto-v-h-p-ng-th-ng-m-i-qu-c-t",
+      "section_title": "VI. WTO VÀ HỢP ĐỒNG THƯƠNG MẠI QUỐC TẾ",
+      "source_number": 42,
+      "prompt": "Nguyên tắc tự do hợp đồng cho phép các bên làm gì?",
+      "answer_text": "Tự do lựa chọn đối tác, thiết lập điều khoản, chọn luật điều chỉnh và cơ quan giải quyết tranh chấp.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-43",
+      "kind": "short_answer",
+      "section_id": "short-vii-kinh-doanh-n-p-thu-v-s-h-u-t-i-s-n",
+      "section_title": "VII. KINH DOANH, NỘP THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 43,
+      "prompt": "Công dân có quyền tự do kinh doanh trong những lĩnh vực nào?",
+      "answer_text": "Trong những mặt hàng, ngành nghề mà pháp luật không cấm.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-44",
+      "kind": "short_answer",
+      "section_id": "short-vii-kinh-doanh-n-p-thu-v-s-h-u-t-i-s-n",
+      "section_title": "VII. KINH DOANH, NỘP THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 44,
+      "prompt": "Nghĩa vụ nộp thuế của công dân được Hiến pháp quy định như thế nào?",
+      "answer_text": "Mọi người có nghĩa vụ nộp thuế theo luật định.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-45",
+      "kind": "short_answer",
+      "section_id": "short-vii-kinh-doanh-n-p-thu-v-s-h-u-t-i-s-n",
+      "section_title": "VII. KINH DOANH, NỘP THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 45,
+      "prompt": "Quyền sở hữu tài sản bao gồm những quyền năng nào?",
+      "answer_text": "Quyền chiếm hữu, quyền sử dụng và quyền định đoạt.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-46",
+      "kind": "short_answer",
+      "section_id": "short-vii-kinh-doanh-n-p-thu-v-s-h-u-t-i-s-n",
+      "section_title": "VII. KINH DOANH, NỘP THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 46,
+      "prompt": "\"Quyền định đoạt\" tài sản là quyền gì?",
+      "answer_text": "Quyền chuyển giao quyền sở hữu, từ bỏ, tiêu dùng hoặc tiêu hủy tài sản.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-47",
+      "kind": "short_answer",
+      "section_id": "short-vii-kinh-doanh-n-p-thu-v-s-h-u-t-i-s-n",
+      "section_title": "VII. KINH DOANH, NỘP THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 47,
+      "prompt": "Người không phải chủ sở hữu có quyền chiếm hữu tài sản khi nào?",
+      "answer_text": "Khi được chủ sở hữu ủy quyền quản lý hoặc thông qua các giao dịch dân sự hợp pháp.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-48",
+      "kind": "short_answer",
+      "section_id": "short-vii-kinh-doanh-n-p-thu-v-s-h-u-t-i-s-n",
+      "section_title": "VII. KINH DOANH, NỘP THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 48,
+      "prompt": "Công dân có nghĩa vụ gì đối với tài sản của người khác?",
+      "answer_text": "Tôn trọng quyền sở hữu, không xâm phạm, không cản trở việc thực hiện quyền sở hữu của người khác.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-49",
+      "kind": "short_answer",
+      "section_id": "short-vii-kinh-doanh-n-p-thu-v-s-h-u-t-i-s-n",
+      "section_title": "VII. KINH DOANH, NỘP THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 49,
+      "prompt": "Khi nhặt được của rơi, công dân phải xử lý như thế nào?",
+      "answer_text": "Phải trả lại cho người mất hoặc thông báo cho cơ quan có trách nhiệm xử lý.",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "short-50",
+      "kind": "short_answer",
+      "section_id": "short-vii-kinh-doanh-n-p-thu-v-s-h-u-t-i-s-n",
+      "section_title": "VII. KINH DOANH, NỘP THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 50,
+      "prompt": "Nếu gây thiệt hại về tài sản cho người khác, công dân có trách nhiệm gì?",
+      "answer_text": "Phải sửa chữa hoặc bồi thường thiệt hại theo quy định của pháp luật",
+      "choices": [],
+      "correct_choice_text": null,
+      "correct_choice_id": null
+    },
+    {
+      "qid": "mcq-1",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-1-h-n-nh-n-v-gia-nh",
+      "section_title": "PHẦN 1: HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 1,
+      "prompt": "Theo quy định, độ tuổi kết hôn của nam và nữ là bao nhiêu?",
+      "answer_text": "Nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nam đủ 18 tuổi, nữ đủ 16 tuổi."
+        },
+        {
+          "id": "B",
+          "text": "Nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên."
+        },
+        {
+          "id": "C",
+          "text": "Nam đủ 20 tuổi, nữ đủ 20 tuổi."
+        },
+        {
+          "id": "D",
+          "text": "Nam đủ 18 tuổi, nữ đủ 18 tuổi."
+        }
+      ],
+      "correct_choice_text": "Nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-2",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-1-h-n-nh-n-v-gia-nh",
+      "section_title": "PHẦN 1: HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 2,
+      "prompt": "Nguyên tắc nào sau đây là cơ bản của chế độ hôn nhân ở nước ta?",
+      "answer_text": "Tự nguyện, tiến bộ, một vợ một chồng, vợ chồng bình đẳng.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cha mẹ đặt đâu con ngồi đó."
+        },
+        {
+          "id": "B",
+          "text": "Tự nguyện, tiến bộ, một vợ một chồng, vợ chồng bình đẳng."
+        },
+        {
+          "id": "C",
+          "text": "Kết hôn phải có sự đồng ý của dòng họ."
+        },
+        {
+          "id": "D",
+          "text": "Ưu tiên quyền quyết định cho người chồng."
+        }
+      ],
+      "correct_choice_text": "Tự nguyện, tiến bộ, một vợ một chồng, vợ chồng bình đẳng.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-3",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-1-h-n-nh-n-v-gia-nh",
+      "section_title": "PHẦN 1: HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 3,
+      "prompt": "Hành vi nào bị pháp luật nghiêm cấm trong hôn nhân?",
+      "answer_text": "Kết hôn giả tạo, lừa dối kết hôn, cưỡng ép kết hôn.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đăng ký kết hôn tại Ủy ban nhân dân xã."
+        },
+        {
+          "id": "B",
+          "text": "Vợ chồng thỏa thuận về nơi cư trú."
+        },
+        {
+          "id": "C",
+          "text": "Kết hôn giả tạo, lừa dối kết hôn, cưỡng ép kết hôn."
+        },
+        {
+          "id": "D",
+          "text": "Vợ chồng cùng nhau chăm sóc con cái."
+        }
+      ],
+      "correct_choice_text": "Kết hôn giả tạo, lừa dối kết hôn, cưỡng ép kết hôn.",
+      "correct_choice_id": "C"
+    },
+    {
+      "qid": "mcq-4",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-1-h-n-nh-n-v-gia-nh",
+      "section_title": "PHẦN 1: HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 4,
+      "prompt": "Người chồng KHÔNG có quyền yêu cầu ly hôn trong trường hợp nào?",
+      "answer_text": "Vợ đang có thai, sinh con hoặc đang nuôi con dưới 12 tháng tuổi.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Vợ bị bệnh tâm thần."
+        },
+        {
+          "id": "B",
+          "text": "Vợ vi phạm nghĩa vụ chung thủy."
+        },
+        {
+          "id": "C",
+          "text": "Vợ đang có thai, sinh con hoặc đang nuôi con dưới 12 tháng tuổi."
+        },
+        {
+          "id": "D",
+          "text": "Vợ chồng đã ly thân nhiều năm."
+        }
+      ],
+      "correct_choice_text": "Vợ đang có thai, sinh con hoặc đang nuôi con dưới 12 tháng tuổi.",
+      "correct_choice_id": "C"
+    },
+    {
+      "qid": "mcq-5",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-1-h-n-nh-n-v-gia-nh",
+      "section_title": "PHẦN 1: HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 5,
+      "prompt": "Vợ và chồng có quyền và nghĩa vụ ngang nhau trong việc nào dưới đây?",
+      "answer_text": "Lựa chọn nơi cư trú, tôn trọng quyền tự do tín ngưỡng của nhau.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ người vợ mới phải làm nội trợ."
+        },
+        {
+          "id": "B",
+          "text": "Người chồng toàn quyền quyết định tài sản chung."
+        },
+        {
+          "id": "C",
+          "text": "Lựa chọn nơi cư trú, tôn trọng quyền tự do tín ngưỡng của nhau."
+        },
+        {
+          "id": "D",
+          "text": "Người chồng quyết định việc học tập của vợ."
+        }
+      ],
+      "correct_choice_text": "Lựa chọn nơi cư trú, tôn trọng quyền tự do tín ngưỡng của nhau.",
+      "correct_choice_id": "C"
+    },
+    {
+      "qid": "mcq-6",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-1-h-n-nh-n-v-gia-nh",
+      "section_title": "PHẦN 1: HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 6,
+      "prompt": "Đối với tài sản chung, việc dùng tài sản để kinh doanh phải:",
+      "answer_text": "Được bàn bạc, thỏa thuận giữa vợ và chồng.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Do người vợ quyết định."
+        },
+        {
+          "id": "B",
+          "text": "Do người chồng quyết định."
+        },
+        {
+          "id": "C",
+          "text": "Được bàn bạc, thỏa thuận giữa vợ và chồng."
+        },
+        {
+          "id": "D",
+          "text": "Do bố mẹ chồng quyết định."
+        }
+      ],
+      "correct_choice_text": "Được bàn bạc, thỏa thuận giữa vợ và chồng.",
+      "correct_choice_id": "C"
+    },
+    {
+      "qid": "mcq-7",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-1-h-n-nh-n-v-gia-nh",
+      "section_title": "PHẦN 1: HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 7,
+      "prompt": "Nội dung nào thể hiện quyền bình đẳng giữa cha mẹ và con?",
+      "answer_text": "Cha mẹ không được phân biệt đối xử với con trên cơ sở giới tính.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cha mẹ có quyền áp đặt mọi ý kiến lên con cái."
+        },
+        {
+          "id": "B",
+          "text": "Cha mẹ không được phân biệt đối xử với con trên cơ sở giới tính."
+        },
+        {
+          "id": "C",
+          "text": "Con cái không cần hỏi ý kiến cha mẹ khi trưởng thành."
+        },
+        {
+          "id": "D",
+          "text": "Cha mẹ chỉ cần nuôi dạy con trai học đại học."
+        }
+      ],
+      "correct_choice_text": "Cha mẹ không được phân biệt đối xử với con trên cơ sở giới tính.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-8",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-1-h-n-nh-n-v-gia-nh",
+      "section_title": "PHẦN 1: HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 8,
+      "prompt": "Nghĩa vụ của con cái đối với cha mẹ là gì?",
+      "answer_text": "Yêu quý, kính trọng, biết ơn, hiếu thảo, phụng dưỡng cha mẹ.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ cần yêu quý cha mẹ khi họ còn giàu có."
+        },
+        {
+          "id": "B",
+          "text": "Có quyền bỏ mặc cha mẹ khi họ mất năng lực hành vi dân sự."
+        },
+        {
+          "id": "C",
+          "text": "Yêu quý, kính trọng, biết ơn, hiếu thảo, phụng dưỡng cha mẹ."
+        },
+        {
+          "id": "D",
+          "text": "Làm theo mọi yêu cầu của cha mẹ dù trái pháp luật."
+        }
+      ],
+      "correct_choice_text": "Yêu quý, kính trọng, biết ơn, hiếu thảo, phụng dưỡng cha mẹ.",
+      "correct_choice_id": "C"
+    },
+    {
+      "qid": "mcq-9",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-1-h-n-nh-n-v-gia-nh",
+      "section_title": "PHẦN 1: HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 9,
+      "prompt": "Khi cha mẹ mất năng lực hành vi dân sự mà không có con, ai có nghĩa vụ nuôi dưỡng?",
+      "answer_text": "Cháu đã thành niên.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Hàng xóm."
+        },
+        {
+          "id": "B",
+          "text": "Cháu đã thành niên."
+        },
+        {
+          "id": "C",
+          "text": "Cơ quan nhà nước địa phương."
+        },
+        {
+          "id": "D",
+          "text": "Bạn bè của cha mẹ."
+        }
+      ],
+      "correct_choice_text": "Cháu đã thành niên.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-10",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-1-h-n-nh-n-v-gia-nh",
+      "section_title": "PHẦN 1: HÔN NHÂN VÀ GIA ĐÌNH",
+      "source_number": 10,
+      "prompt": "Hành vi nào vi phạm chế độ một vợ một chồng?",
+      "answer_text": "Đang có vợ/chồng mà kết hôn hoặc chung sống như vợ chồng với người khác.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Vợ chồng ly thân."
+        },
+        {
+          "id": "B",
+          "text": "Đang có vợ/chồng mà kết hôn hoặc chung sống như vợ chồng với người khác."
+        },
+        {
+          "id": "C",
+          "text": "Vợ chồng thỏa thuận chia tài sản khi đang trong thời kỳ hôn nhân."
+        },
+        {
+          "id": "D",
+          "text": "Người độc thân kết hôn với người độc thân."
+        }
+      ],
+      "correct_choice_text": "Đang có vợ/chồng mà kết hôn hoặc chung sống như vợ chồng với người khác.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-11",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-2-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "PHẦN 2: QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 11,
+      "prompt": "Mọi công dân đều bình đẳng về cơ hội học tập có nghĩa là:",
+      "answer_text": "Không phân biệt dân tộc, tôn giáo, giới tính, địa vị xã hội.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mọi học sinh đều phải đạt điểm số như nhau."
+        },
+        {
+          "id": "B",
+          "text": "Không phân biệt dân tộc, tôn giáo, giới tính, địa vị xã hội."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ những người có hộ khẩu thành phố mới được đi học."
+        },
+        {
+          "id": "D",
+          "text": "Nhà nước chỉ đầu tư giáo dục cho người nghèo."
+        }
+      ],
+      "correct_choice_text": "Không phân biệt dân tộc, tôn giáo, giới tính, địa vị xã hội.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-12",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-2-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "PHẦN 2: QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 12,
+      "prompt": "Việc công dân có thể học từ bậc tiểu học đến đại học và sau đại học là:",
+      "answer_text": "Học không hạn chế.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Học thường xuyên."
+        },
+        {
+          "id": "B",
+          "text": "Học không hạn chế."
+        },
+        {
+          "id": "C",
+          "text": "Học suốt đời."
+        },
+        {
+          "id": "D",
+          "text": "Học theo sở thích."
+        }
+      ],
+      "correct_choice_text": "Học không hạn chế.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-13",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-2-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "PHẦN 2: QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 13,
+      "prompt": "Trường hợp ông Đ 70 tuổi vẫn đi học đại học là minh chứng cho:",
+      "answer_text": "Quyền học suốt đời.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Quyền học bất cứ ngành nghề nào."
+        },
+        {
+          "id": "B",
+          "text": "Nghĩa vụ giáo dục bắt buộc."
+        },
+        {
+          "id": "C",
+          "text": "Quyền học suốt đời."
+        },
+        {
+          "id": "D",
+          "text": "Quyền được bảo vệ trong học tập."
+        }
+      ],
+      "correct_choice_text": "Quyền học suốt đời.",
+      "correct_choice_id": "C"
+    },
+    {
+      "qid": "mcq-14",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-2-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "PHẦN 2: QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 14,
+      "prompt": "Theo Luật Giáo dục 2019, công dân trong độ tuổi quy định có nghĩa vụ:",
+      "answer_text": "Học tập để thực hiện phổ cập giáo dục.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Phải đi du học."
+        },
+        {
+          "id": "B",
+          "text": "Học tập để thực hiện phổ cập giáo dục."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ cần học hết lớp 5."
+        },
+        {
+          "id": "D",
+          "text": "Phải thi đỗ vào trường chuyên."
+        }
+      ],
+      "correct_choice_text": "Học tập để thực hiện phổ cập giáo dục.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-15",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-2-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "PHẦN 2: QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 15,
+      "prompt": "Nhà nước thực hiện chính sách gì đối với học sinh vùng đặc biệt khó khăn?",
+      "answer_text": "Trợ cấp và miễn, giảm học phí.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ép buộc phải học nghề."
+        },
+        {
+          "id": "B",
+          "text": "Trợ cấp và miễn, giảm học phí."
+        },
+        {
+          "id": "C",
+          "text": "Không cần thực hiện nghĩa vụ học tập."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ cho phép học tại địa phương."
+        }
+      ],
+      "correct_choice_text": "Trợ cấp và miễn, giảm học phí.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-16",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-2-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "PHẦN 2: QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 16,
+      "prompt": "Một trong những nhiệm vụ của người học là:",
+      "answer_text": "Tôn trọng nhà giáo, cán bộ và người lao động của cơ sở giáo dục.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Có quyền phản đối mọi nội quy trường học."
+        },
+        {
+          "id": "B",
+          "text": "Tôn trọng nhà giáo, cán bộ và người lao động của cơ sở giáo dục."
+        },
+        {
+          "id": "C",
+          "text": "Có thể nhờ người khác thi hộ."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ học những môn mình yêu thích."
+        }
+      ],
+      "correct_choice_text": "Tôn trọng nhà giáo, cán bộ và người lao động của cơ sở giáo dục.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-17",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-2-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "PHẦN 2: QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 17,
+      "prompt": "Công dân được học bằng nhiều hình thức (chính quy, vừa làm vừa học) là biểu hiện của:",
+      "answer_text": "Học thường xuyên.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Học không hạn chế."
+        },
+        {
+          "id": "B",
+          "text": "Học thường xuyên."
+        },
+        {
+          "id": "C",
+          "text": "Học theo yêu cầu xã hội."
+        },
+        {
+          "id": "D",
+          "text": "Phổ cập giáo dục."
+        }
+      ],
+      "correct_choice_text": "Học thường xuyên.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-18",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-2-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "PHẦN 2: QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 18,
+      "prompt": "Hành vi nào vi phạm quyền học tập của công dân?",
+      "answer_text": "Ngăn cấm con gái đi học để đi làm kiếm tiền giúp gia đình.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tự học thêm ngoại ngữ tại nhà."
+        },
+        {
+          "id": "B",
+          "text": "Đăng ký thi vào ngành nghề mình yêu thích."
+        },
+        {
+          "id": "C",
+          "text": "Ngăn cấm con gái đi học để đi làm kiếm tiền giúp gia đình."
+        },
+        {
+          "id": "D",
+          "text": "Tham gia các câu lạc bộ tại trường."
+        }
+      ],
+      "correct_choice_text": "Ngăn cấm con gái đi học để đi làm kiếm tiền giúp gia đình.",
+      "correct_choice_id": "C"
+    },
+    {
+      "qid": "mcq-19",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-2-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "PHẦN 2: QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 19,
+      "prompt": "Nhà nước ưu tiên tạo điều kiện học tập cho đối tượng nào?",
+      "answer_text": "Trẻ em có hoàn cảnh đặc biệt, người khuyết tật, hộ nghèo.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ những người giàu có."
+        },
+        {
+          "id": "B",
+          "text": "Trẻ em có hoàn cảnh đặc biệt, người khuyết tật, hộ nghèo."
+        },
+        {
+          "id": "C",
+          "text": "Những người không muốn đi học."
+        },
+        {
+          "id": "D",
+          "text": "Con em các gia đình ở thành phố lớn."
+        }
+      ],
+      "correct_choice_text": "Trẻ em có hoàn cảnh đặc biệt, người khuyết tật, hộ nghèo.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-20",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-2-quy-n-v-ngh-a-v-trong-h-c-t-p",
+      "section_title": "PHẦN 2: QUYỀN VÀ NGHĨA VỤ TRONG HỌC TẬP",
+      "source_number": 20,
+      "prompt": "Việc học sinh đạt giải quốc gia được tuyển thẳng vào đại học thể hiện:",
+      "answer_text": "Quyền được tạo điều kiện để phát triển tài năng.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nghĩa vụ của người học."
+        },
+        {
+          "id": "B",
+          "text": "Quyền được tạo điều kiện để phát triển tài năng."
+        },
+        {
+          "id": "C",
+          "text": "Sự bất bình đẳng trong giáo dục."
+        },
+        {
+          "id": "D",
+          "text": "Phổ cập giáo dục bắt buộc."
+        }
+      ],
+      "correct_choice_text": "Quyền được tạo điều kiện để phát triển tài năng.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-21",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-3-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "PHẦN 3: BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 21,
+      "prompt": "Theo Hiến pháp 2013, mọi người có quyền gì về y tế?",
+      "answer_text": "Được bảo vệ, chăm sóc sức khỏe và bình đẳng sử dụng dịch vụ y tế.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ được khám bệnh tại bệnh viện tư."
+        },
+        {
+          "id": "B",
+          "text": "Được bảo vệ, chăm sóc sức khỏe và bình đẳng sử dụng dịch vụ y tế."
+        },
+        {
+          "id": "C",
+          "text": "Được miễn phí hoàn toàn mọi dịch vụ y tế."
+        },
+        {
+          "id": "D",
+          "text": "Tự ý kê đơn thuốc mà không cần bác sĩ."
+        }
+      ],
+      "correct_choice_text": "Được bảo vệ, chăm sóc sức khỏe và bình đẳng sử dụng dịch vụ y tế.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-22",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-3-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "PHẦN 3: BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 22,
+      "prompt": "Người bệnh có quyền gì khi điều trị tại cơ sở y tế?",
+      "answer_text": "Được giữ bí mật thông tin trong hồ sơ bệnh án.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Được giữ bí mật thông tin trong hồ sơ bệnh án."
+        },
+        {
+          "id": "B",
+          "text": "Có quyền xúc phạm nhân viên y tế nếu không hài lòng."
+        },
+        {
+          "id": "C",
+          "text": "Được yêu cầu chữa khỏi bệnh bằng mọi giá."
+        },
+        {
+          "id": "D",
+          "text": "Không cần trả chi phí khám chữa bệnh."
+        }
+      ],
+      "correct_choice_text": "Được giữ bí mật thông tin trong hồ sơ bệnh án.",
+      "correct_choice_id": "A"
+    },
+    {
+      "qid": "mcq-23",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-3-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "PHẦN 3: BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 23,
+      "prompt": "Nghĩa vụ của người bệnh là gì?",
+      "answer_text": "Tôn trọng người hành nghề y và chấp hành nội quy cơ sở y tế.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ cần cung cấp tên giả để bảo mật."
+        },
+        {
+          "id": "B",
+          "text": "Tôn trọng người hành nghề y và chấp hành nội quy cơ sở y tế."
+        },
+        {
+          "id": "C",
+          "text": "Có quyền đe dọa bác sĩ để được chữa trị trước."
+        },
+        {
+          "id": "D",
+          "text": "Không cần hợp tác với nhân viên y tế."
+        }
+      ],
+      "correct_choice_text": "Tôn trọng người hành nghề y và chấp hành nội quy cơ sở y tế.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-24",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-3-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "PHẦN 3: BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 24,
+      "prompt": "\"An sinh xã hội\" là hệ thống chính sách nhằm:",
+      "answer_text": "Hạn chế rủi ro cho công dân khi bị mất hoặc giảm thu nhập.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Giúp mọi người trở nên giàu có nhanh chóng."
+        },
+        {
+          "id": "B",
+          "text": "Hạn chế rủi ro cho công dân khi bị mất hoặc giảm thu nhập."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ dành cho những người thất nghiệp."
+        },
+        {
+          "id": "D",
+          "text": "Ép buộc mọi người phải gửi tiết kiệm."
+        }
+      ],
+      "correct_choice_text": "Hạn chế rủi ro cho công dân khi bị mất hoặc giảm thu nhập.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-25",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-3-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "PHẦN 3: BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 25,
+      "prompt": "Nhà nước hỗ trợ đột xuất cho công dân trong trường hợp nào?",
+      "answer_text": "Gặp thiên tai, dịch bệnh, hỏa hoạn.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Muốn mua xe hơi."
+        },
+        {
+          "id": "B",
+          "text": "Gặp thiên tai, dịch bệnh, hỏa hoạn."
+        },
+        {
+          "id": "C",
+          "text": "Đi du lịch dài ngày."
+        },
+        {
+          "id": "D",
+          "text": "Tự ý nghỉ việc."
+        }
+      ],
+      "correct_choice_text": "Gặp thiên tai, dịch bệnh, hỏa hoạn.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-26",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-3-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "PHẦN 3: BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 26,
+      "prompt": "Người lao động có quyền gì đối với bảo hiểm xã hội?",
+      "answer_text": "Được hưởng lương hưu và trợ cấp đầy đủ, kịp thời theo quy định.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ được hưởng trợ cấp khi bị sa thải vì vi phạm kỷ luật."
+        },
+        {
+          "id": "B",
+          "text": "Được hưởng lương hưu và trợ cấp đầy đủ, kịp thời theo quy định."
+        },
+        {
+          "id": "C",
+          "text": "Có quyền cho người khác mượn sổ bảo hiểm."
+        },
+        {
+          "id": "D",
+          "text": "Không cần đóng phí vẫn được hưởng quyền lợi."
+        }
+      ],
+      "correct_choice_text": "Được hưởng lương hưu và trợ cấp đầy đủ, kịp thời theo quy định.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-27",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-3-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "PHẦN 3: BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 27,
+      "prompt": "Hành vi nào bị nghiêm cấm trong tham gia bảo hiểm y tế?",
+      "answer_text": "Cho người khác mượn thẻ bảo hiểm y tế.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Sử dụng thẻ bảo hiểm để khám bệnh đúng tuyến."
+        },
+        {
+          "id": "B",
+          "text": "Cho người khác mượn thẻ bảo hiểm y tế."
+        },
+        {
+          "id": "C",
+          "text": "Đăng ký mua bảo hiểm tự nguyện."
+        },
+        {
+          "id": "D",
+          "text": "Đổi nơi đăng ký khám chữa bệnh ban đầu."
+        }
+      ],
+      "correct_choice_text": "Cho người khác mượn thẻ bảo hiểm y tế.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-28",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-3-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "PHẦN 3: BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 28,
+      "prompt": "Đối tượng nào được Nhà nước cấp thẻ bảo hiểm y tế miễn phí?",
+      "answer_text": "Người nghèo, đồng bào dân tộc thiểu số vùng khó khăn.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mọi công dân không phân biệt giàu nghèo."
+        },
+        {
+          "id": "B",
+          "text": "Người nghèo, đồng bào dân tộc thiểu số vùng khó khăn."
+        },
+        {
+          "id": "C",
+          "text": "Những người đang đi làm có thu nhập cao."
+        },
+        {
+          "id": "D",
+          "text": "Người sinh sống tại các thành phố trực thuộc trung ương."
+        }
+      ],
+      "correct_choice_text": "Người nghèo, đồng bào dân tộc thiểu số vùng khó khăn.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-29",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-3-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "PHẦN 3: BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 29,
+      "prompt": "Doanh nghiệp có nghĩa vụ gì đối với người lao động?",
+      "answer_text": "Thực hiện các chính sách, chế độ bảo hiểm xã hội, bảo hiểm y tế.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Có quyền ngược đãi lao động nếu họ làm sai."
+        },
+        {
+          "id": "B",
+          "text": "Thực hiện các chính sách, chế độ bảo hiểm xã hội, bảo hiểm y tế."
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng lao động trẻ em làm các công việc nặng nhọc."
+        },
+        {
+          "id": "D",
+          "text": "Không cần trang bị bảo hộ lao động để tiết kiệm chi phí."
+        }
+      ],
+      "correct_choice_text": "Thực hiện các chính sách, chế độ bảo hiểm xã hội, bảo hiểm y tế.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-30",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-3-b-o-v-s-c-kh-e-v-an-sinh-x-h-i",
+      "section_title": "PHẦN 3: BẢO VỆ SỨC KHỎE VÀ AN SINH XÃ HỘI",
+      "source_number": 30,
+      "prompt": "Quyền được bảo đảm an sinh xã hội thuộc về:",
+      "answer_text": "Mọi công dân không phân biệt giới tính, tôn giáo, trình độ.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ những người có quốc tịch Việt Nam sống ở nước ngoài."
+        },
+        {
+          "id": "B",
+          "text": "Mọi công dân không phân biệt giới tính, tôn giáo, trình độ."
+        },
+        {
+          "id": "C",
+          "text": "Những người có đóng góp lớn cho xã hội."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ những người làm việc trong cơ quan nhà nước."
+        }
+      ],
+      "correct_choice_text": "Mọi công dân không phân biệt giới tính, tôn giáo, trình độ.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-31",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-4-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "PHẦN 4: DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 31,
+      "prompt": "Mọi người có quyền gì đối với di sản văn hóa?",
+      "answer_text": "Hưởng thụ, tiếp cận và tham quan các giá trị văn hóa.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tự ý mang cổ vật về nhà riêng cất giữ."
+        },
+        {
+          "id": "B",
+          "text": "Hưởng thụ, tiếp cận và tham quan các giá trị văn hóa."
+        },
+        {
+          "id": "C",
+          "text": "Có quyền viết vẽ lên các di tích lịch sử."
+        },
+        {
+          "id": "D",
+          "text": "Đem bán di sản quốc gia để lấy tiền."
+        }
+      ],
+      "correct_choice_text": "Hưởng thụ, tiếp cận và tham quan các giá trị văn hóa.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-32",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-4-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "PHẦN 4: DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 32,
+      "prompt": "Nghĩa vụ của công dân khi phát hiện cổ vật là:",
+      "answer_text": "Thông báo kịp thời và giao nộp cho cơ quan nhà nước có thẩm quyền.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Giấu kín để không bị thu hồi."
+        },
+        {
+          "id": "B",
+          "text": "Thông báo kịp thời và giao nộp cho cơ quan nhà nước có thẩm quyền."
+        },
+        {
+          "id": "C",
+          "text": "Đem bán cho người sưu tầm nước ngoài."
+        },
+        {
+          "id": "D",
+          "text": "Tự ý đào bới thêm để tìm kiếm kho báu."
+        }
+      ],
+      "correct_choice_text": "Thông báo kịp thời và giao nộp cho cơ quan nhà nước có thẩm quyền.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-33",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-4-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "PHẦN 4: DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 33,
+      "prompt": "Hiến pháp 2013 quy định mọi người có nghĩa vụ gì về môi trường?",
+      "answer_text": "Có nghĩa vụ bảo vệ môi trường.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ cần bảo vệ môi trường trong nhà mình."
+        },
+        {
+          "id": "B",
+          "text": "Có nghĩa vụ bảo vệ môi trường."
+        },
+        {
+          "id": "C",
+          "text": "Có quyền xả rác nơi công cộng nếu không có biển cấm."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ bảo vệ môi trường khi có cán bộ kiểm tra."
+        }
+      ],
+      "correct_choice_text": "Có nghĩa vụ bảo vệ môi trường.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-34",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-4-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "PHẦN 4: DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 34,
+      "prompt": "Hành vi nào bị nghiêm cấm trong bảo vệ môi trường?",
+      "answer_text": "Xả nước thải, khí thải chưa được xử lý đạt chuẩn ra môi trường.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Trồng thêm nhiều cây xanh xung quanh khu dân cư."
+        },
+        {
+          "id": "B",
+          "text": "Xả nước thải, khí thải chưa được xử lý đạt chuẩn ra môi trường."
+        },
+        {
+          "id": "C",
+          "text": "Phân loại rác thải tại nguồn."
+        },
+        {
+          "id": "D",
+          "text": "Tham gia các hoạt động làm sạch bờ biển."
+        }
+      ],
+      "correct_choice_text": "Xả nước thải, khí thải chưa được xử lý đạt chuẩn ra môi trường.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-35",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-4-di-s-n-v-n-h-a-m-i-tr-ng-v-t-i-nguy-n",
+      "section_title": "PHẦN 4: DI SẢN VĂN HÓA, MÔI TRƯỜNG VÀ TÀI NGUYÊN",
+      "source_number": 35,
+      "prompt": "Khai thác tài nguyên thiên nhiên phải tuân theo nguyên tắc:",
+      "answer_text": "Khai thác đi đôi với giữ gìn, tái tạo và theo quy định pháp luật.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Khai thác càng nhanh càng tốt."
+        },
+        {
+          "id": "B",
+          "text": "Khai thác đi đôi với giữ gìn, tái tạo và theo quy định pháp luật."
+        },
+        {
+          "id": "C",
+          "text": "Tự do khai thác bất cứ đâu nếu thấy có tài nguyên."
+        },
+        {
+          "id": "D",
+          "text": "Không cần xin giấy phép nếu khai thác quy mô nhỏ."
+        }
+      ],
+      "correct_choice_text": "Khai thác đi đôi với giữ gìn, tái tạo và theo quy định pháp luật.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-36",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-5-ph-p-lu-t-qu-c-t-wto-v-th-ng-m-i",
+      "section_title": "PHẦN 5: PHÁP LUẬT QUỐC TẾ, WTO VÀ THƯƠNG MẠI",
+      "source_number": 36,
+      "prompt": "Chủ thể chủ yếu của pháp luật quốc tế là:",
+      "answer_text": "Các quốc gia.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Các cá nhân riêng lẻ."
+        },
+        {
+          "id": "B",
+          "text": "Các quốc gia."
+        },
+        {
+          "id": "C",
+          "text": "Các công ty đa quốc gia."
+        },
+        {
+          "id": "D",
+          "text": "Các tổ chức phi chính phủ."
+        }
+      ],
+      "correct_choice_text": "Các quốc gia.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-37",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-5-ph-p-lu-t-qu-c-t-wto-v-th-ng-m-i",
+      "section_title": "PHẦN 5: PHÁP LUẬT QUỐC TẾ, WTO VÀ THƯƠNG MẠI",
+      "source_number": 37,
+      "prompt": "Nguyên tắc \"Cấm dùng vũ lực\" yêu cầu các quốc gia:",
+      "answer_text": "Từ bỏ việc đe dọa dùng vũ lực chống lại độc lập của nước khác.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Có quyền dùng vũ lực để giải quyết tranh chấp kinh tế."
+        },
+        {
+          "id": "B",
+          "text": "Từ bỏ việc đe dọa dùng vũ lực chống lại độc lập của nước khác."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ dùng vũ lực khi thấy quốc gia khác yếu hơn."
+        },
+        {
+          "id": "D",
+          "text": "Được phép xâm lược nước khác để bảo vệ nhân quyền."
+        }
+      ],
+      "correct_choice_text": "Từ bỏ việc đe dọa dùng vũ lực chống lại độc lập của nước khác.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-38",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-5-ph-p-lu-t-qu-c-t-wto-v-th-ng-m-i",
+      "section_title": "PHẦN 5: PHÁP LUẬT QUỐC TẾ, WTO VÀ THƯƠNG MẠI",
+      "source_number": 38,
+      "prompt": "Lãnh thổ quốc gia bao gồm những bộ phận nào?",
+      "answer_text": "Vùng đất, vùng nước, vùng trời và vùng lòng đất.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ có đất liền."
+        },
+        {
+          "id": "B",
+          "text": "Vùng đất, vùng nước, vùng trời và vùng lòng đất."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ bao gồm vùng biển lãnh hải."
+        },
+        {
+          "id": "D",
+          "text": "Khoảng không vũ trụ bên trên các nước láng giềng."
+        }
+      ],
+      "correct_choice_text": "Vùng đất, vùng nước, vùng trời và vùng lòng đất.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-39",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-5-ph-p-lu-t-qu-c-t-wto-v-th-ng-m-i",
+      "section_title": "PHẦN 5: PHÁP LUẬT QUỐC TẾ, WTO VÀ THƯƠNG MẠI",
+      "source_number": 39,
+      "prompt": "Biên giới quốc gia trong lòng đất được xác định là:",
+      "answer_text": "Mặt thẳng đứng từ biên giới trên bộ và trên biển xuống lòng đất.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Độ sâu 100m tính từ mặt đất."
+        },
+        {
+          "id": "B",
+          "text": "Mặt thẳng đứng từ biên giới trên bộ và trên biển xuống lòng đất."
+        },
+        {
+          "id": "C",
+          "text": "Tùy thuộc vào vị trí các mỏ khoáng sản."
+        },
+        {
+          "id": "D",
+          "text": "Toàn bộ lòng đất bên dưới các đại dương."
+        }
+      ],
+      "correct_choice_text": "Mặt thẳng đứng từ biên giới trên bộ và trên biển xuống lòng đất.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-40",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-5-ph-p-lu-t-qu-c-t-wto-v-th-ng-m-i",
+      "section_title": "PHẦN 5: PHÁP LUẬT QUỐC TẾ, WTO VÀ THƯƠNG MẠI",
+      "source_number": 40,
+      "prompt": "\"Đối xử tối huệ quốc\" (MFN) trong WTO nghĩa là:",
+      "answer_text": "Ưu đãi dành cho một nước phải được áp dụng cho tất cả các nước thành viên.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ưu tiên đặc biệt cho hàng hóa sản xuất trong nước."
+        },
+        {
+          "id": "B",
+          "text": "Ưu đãi dành cho một nước phải được áp dụng cho tất cả các nước thành viên."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ giao thương với các nước láng giềng."
+        },
+        {
+          "id": "D",
+          "text": "Đánh thuế cao đối với các nước giàu."
+        }
+      ],
+      "correct_choice_text": "Ưu đãi dành cho một nước phải được áp dụng cho tất cả các nước thành viên.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-41",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-5-ph-p-lu-t-qu-c-t-wto-v-th-ng-m-i",
+      "section_title": "PHẦN 5: PHÁP LUẬT QUỐC TẾ, WTO VÀ THƯƠNG MẠI",
+      "source_number": 41,
+      "prompt": "\"Đối xử quốc gia\" (NT) trong WTO yêu cầu:",
+      "answer_text": "Hàng nhập khẩu được hưởng ưu đãi không kém hơn hàng trong nước.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Hàng nhập khẩu phải rẻ hơn hàng trong nước."
+        },
+        {
+          "id": "B",
+          "text": "Hàng nhập khẩu được hưởng ưu đãi không kém hơn hàng trong nước."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ bán hàng cho công dân của mình."
+        },
+        {
+          "id": "D",
+          "text": "Ép buộc các nước khác phải dùng ngôn ngữ của mình."
+        }
+      ],
+      "correct_choice_text": "Hàng nhập khẩu được hưởng ưu đãi không kém hơn hàng trong nước.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-42",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-5-ph-p-lu-t-qu-c-t-wto-v-th-ng-m-i",
+      "section_title": "PHẦN 5: PHÁP LUẬT QUỐC TẾ, WTO VÀ THƯƠNG MẠI",
+      "source_number": 42,
+      "prompt": "Đặc điểm của hợp đồng thương mại quốc tế là:",
+      "answer_text": "Có ít nhất một bên là thương nhân, quốc gia hoặc tổ chức kinh tế.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ xảy ra giữa các cá nhân trong cùng một quốc gia."
+        },
+        {
+          "id": "B",
+          "text": "Có ít nhất một bên là thương nhân, quốc gia hoặc tổ chức kinh tế."
+        },
+        {
+          "id": "C",
+          "text": "Đối tượng luôn là bất động sản."
+        },
+        {
+          "id": "D",
+          "text": "Không thể di chuyển qua biên giới."
+        }
+      ],
+      "correct_choice_text": "Có ít nhất một bên là thương nhân, quốc gia hoặc tổ chức kinh tế.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-43",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-5-ph-p-lu-t-qu-c-t-wto-v-th-ng-m-i",
+      "section_title": "PHẦN 5: PHÁP LUẬT QUỐC TẾ, WTO VÀ THƯƠNG MẠI",
+      "source_number": 43,
+      "prompt": "Nguyên tắc tự do hợp đồng cho phép các bên:",
+      "answer_text": "Tự do lựa chọn đối tác và thiết lập các điều khoản.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ép buộc bên kia phải ký kết theo ý mình."
+        },
+        {
+          "id": "B",
+          "text": "Tự do lựa chọn đối tác và thiết lập các điều khoản."
+        },
+        {
+          "id": "C",
+          "text": "Vi phạm điều cấm của luật pháp quốc gia."
+        },
+        {
+          "id": "D",
+          "text": "Thay đổi nội dung hợp đồng mà không cần báo trước."
+        }
+      ],
+      "correct_choice_text": "Tự do lựa chọn đối tác và thiết lập các điều khoản.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-44",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-5-ph-p-lu-t-qu-c-t-wto-v-th-ng-m-i",
+      "section_title": "PHẦN 5: PHÁP LUẬT QUỐC TẾ, WTO VÀ THƯƠNG MẠI",
+      "source_number": 44,
+      "prompt": "Khi một bên không thực hiện đúng hợp đồng, bên bị vi phạm có quyền:",
+      "answer_text": "Yêu cầu bồi thường thiệt hại hoặc đình chỉ thực hiện hợp đồng.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Xúc phạm danh dự của bên vi phạm."
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu bồi thường thiệt hại hoặc đình chỉ thực hiện hợp đồng."
+        },
+        {
+          "id": "C",
+          "text": "Tự ý thu hồi toàn bộ tài sản của bên kia mà không cần tòa án."
+        },
+        {
+          "id": "D",
+          "text": "Ép buộc người thân của bên vi phạm phải trả nợ thay."
+        }
+      ],
+      "correct_choice_text": "Yêu cầu bồi thường thiệt hại hoặc đình chỉ thực hiện hợp đồng.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-45",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-6-kinh-doanh-thu-v-s-h-u-t-i-s-n",
+      "section_title": "PHẦN 6: KINH DOANH, THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 45,
+      "prompt": "Công dân có quyền tự do kinh doanh trong những ngành nghề nào?",
+      "answer_text": "Ngành nghề mà pháp luật không cấm.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mọi ngành nghề bất kể có hại hay không."
+        },
+        {
+          "id": "B",
+          "text": "Ngành nghề mà pháp luật không cấm."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ những ngành nghề cha mẹ truyền lại."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ những mặt hàng có lợi nhuận trên 100%."
+        }
+      ],
+      "correct_choice_text": "Ngành nghề mà pháp luật không cấm.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-46",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-6-kinh-doanh-thu-v-s-h-u-t-i-s-n",
+      "section_title": "PHẦN 6: KINH DOANH, THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 46,
+      "prompt": "Nghĩa vụ nộp thuế của công dân được quy định là:",
+      "answer_text": "Nghĩa vụ theo luật định.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Sự đóng góp tùy hỷ."
+        },
+        {
+          "id": "B",
+          "text": "Nghĩa vụ theo luật định."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ dành cho người có thu nhập từ 100 triệu/tháng."
+        },
+        {
+          "id": "D",
+          "text": "Có thể trốn thuế nếu thấy mức thuế quá cao."
+        }
+      ],
+      "correct_choice_text": "Nghĩa vụ theo luật định.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-47",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-6-kinh-doanh-thu-v-s-h-u-t-i-s-n",
+      "section_title": "PHẦN 6: KINH DOANH, THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 47,
+      "prompt": "Quyền sở hữu tài sản bao gồm các quyền năng nào?",
+      "answer_text": "Chiếm hữu, sử dụng và định đoạt.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chiếm hữu và tiêu dùng."
+        },
+        {
+          "id": "B",
+          "text": "Chiếm hữu, sử dụng và định đoạt."
+        },
+        {
+          "id": "C",
+          "text": "Mua bán và tặng cho."
+        },
+        {
+          "id": "D",
+          "text": "Giữ gìn và bảo quản."
+        }
+      ],
+      "correct_choice_text": "Chiếm hữu, sử dụng và định đoạt.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-48",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-6-kinh-doanh-thu-v-s-h-u-t-i-s-n",
+      "section_title": "PHẦN 6: KINH DOANH, THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 48,
+      "prompt": "\"Quyền định đoạt\" tài sản được hiểu là:",
+      "answer_text": "Quyền chuyển giao quyền sở hữu hoặc tiêu hủy tài sản.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Quyền nắm giữ tài sản."
+        },
+        {
+          "id": "B",
+          "text": "Quyền khai thác công dụng của tài sản."
+        },
+        {
+          "id": "C",
+          "text": "Quyền chuyển giao quyền sở hữu hoặc tiêu hủy tài sản."
+        },
+        {
+          "id": "D",
+          "text": "Quyền bảo vệ tài sản khỏi kẻ trộm."
+        }
+      ],
+      "correct_choice_text": "Quyền chuyển giao quyền sở hữu hoặc tiêu hủy tài sản.",
+      "correct_choice_id": "C"
+    },
+    {
+      "qid": "mcq-49",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-6-kinh-doanh-thu-v-s-h-u-t-i-s-n",
+      "section_title": "PHẦN 6: KINH DOANH, THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 49,
+      "prompt": "Khi nhặt được của rơi, công dân có nghĩa vụ:",
+      "answer_text": "Trả lại cho người mất hoặc thông báo cho cơ quan có trách nhiệm.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tự ý chiếm đoạt làm của riêng."
+        },
+        {
+          "id": "B",
+          "text": "Trả lại cho người mất hoặc thông báo cho cơ quan có trách nhiệm."
+        },
+        {
+          "id": "C",
+          "text": "Đem tặng cho bạn bè."
+        },
+        {
+          "id": "D",
+          "text": "Vứt bỏ nếu thấy tài sản không có giá trị lớn."
+        }
+      ],
+      "correct_choice_text": "Trả lại cho người mất hoặc thông báo cho cơ quan có trách nhiệm.",
+      "correct_choice_id": "B"
+    },
+    {
+      "qid": "mcq-50",
+      "kind": "mcq",
+      "section_id": "mcq-ph-n-6-kinh-doanh-thu-v-s-h-u-t-i-s-n",
+      "section_title": "PHẦN 6: KINH DOANH, THUẾ VÀ SỞ HỮU TÀI SẢN",
+      "source_number": 50,
+      "prompt": "Người không phải chủ sở hữu có quyền chiếm hữu tài sản khi nào?",
+      "answer_text": "Khi được chủ sở hữu ủy quyền quản lý thông qua giao dịch dân sự.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Khi họ thích tài sản đó."
+        },
+        {
+          "id": "B",
+          "text": "Khi được chủ sở hữu ủy quyền quản lý thông qua giao dịch dân sự."
+        },
+        {
+          "id": "C",
+          "text": "Khi tài sản đó không được chủ sở hữu trông giữ cẩn thận."
+        },
+        {
+          "id": "D",
+          "text": "Khi họ nhặt được và không muốn trả lại."
+        }
+      ],
+      "correct_choice_text": "Khi được chủ sở hữu ủy quyền quản lý thông qua giao dịch dân sự.",
+      "correct_choice_id": "B"
+    }
+  ]
+}
